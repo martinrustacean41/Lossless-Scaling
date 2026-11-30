@@ -1,0 +1,13 @@
+{
+  "package": "Lossless Scaling",
+  "version": "v1.2.1",
+  "buildId": "99d4247c",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
