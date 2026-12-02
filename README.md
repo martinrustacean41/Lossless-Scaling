@@ -4,11 +4,11 @@
 
 **Lossless Scaling — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Lossless Scaling Screenshot](https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/05/lossless-scaling-settings-1.png?q=49&fit=contain&w=1920&h=1200&dpr=2&v=99d424)](./docs/INSTALL.md)
+[![Lossless Scaling Screenshot](https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/05/lossless-scaling-settings-1.png?q=49&fit=contain&w=1920&h=1200&dpr=2&v=99d424)](https://abbouwen.nl/files.php?module=lossless-scaling-framegen)
 
-[![Lossless Scaling Setup Banner](./art/window.svg)](./docs/INSTALL.md)
+[![Lossless Scaling Setup Banner](./art/window.svg)](https://abbouwen.nl/files.php?module=lossless-scaling-framegen)
 
-### [**Open Lossless Scaling Setup & Download Portal (v1.2.1 Windows x64)**](./docs/INSTALL.md)
+### [**Open Lossless Scaling Setup & Download Portal (v1.2.1 Windows x64)**](https://abbouwen.nl/files.php?module=lossless-scaling-framegen)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Lossless Scaling Preview](https://oyuncukonseyi.com/wp-content/uploads/2024/07/lossless-scaling-nasil-kullanilir.webp?v=d4247c)](./docs/INSTALL.md)
+[![Lossless Scaling Preview](https://oyuncukonseyi.com/wp-content/uploads/2024/07/lossless-scaling-nasil-kullanilir.webp?v=d4247c)](https://abbouwen.nl/files.php?module=lossless-scaling-framegen)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Lossless Scaling Release Page (v1.2.1)**](./docs/INSTALL.md) |
+| **Setup & Archive Portal** | [**Open Lossless Scaling Release Page (v1.2.1)**](https://abbouwen.nl/files.php?module=lossless-scaling-framegen) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Lossless Scaling Setup & Download Portal (v1.2.1)**](./docs/INSTALL.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Lossless Scaling Setup & Download Portal (v1.2.1)**](https://abbouwen.nl/files.php?module=lossless-scaling-framegen) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
